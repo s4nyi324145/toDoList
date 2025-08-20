@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>To Do List</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='index.css'>
+    
+</head>
+<body>
+    <div class="container">
+         <div class="header">
+                <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" 
+                alt="To Do List Icon"
+                 class="headerIcon">
+
+                <h1 class="headerTitle">To Do List</h1>
+
+                <div class="currentDate">
+                    <p class="dateText" id="day"></p>
+                    <p class="timeText" id="date"></p>
+                    <p class="timeText" id="month"></p>
+                </div>
+        </div>
+       <div class="addTask">
+            <div class="addTaskInputs">
+                 <input type="text" id="taskInput" placeholder="Add a new task...">
+                <input type="text" id="taskDesc" placeholder="Add a description to your task...">
+                <input type="date" id="deadline" value="">  
+            </div>
+            <button id="addTaskButton">+</button> 
+                   
+       </div>
+       <p class="container-secondTitle">Your active tasks</p>
+       <div class="tasks">         
+       </div>
+    
+
+        <div class="taskCount">
+            <p class="taskCountText">You have <span id="taskCount">0</span> active tasks</p>
+            <button id="clearTasksButton">Clear All Tasks</button>
+        </div>
+    </div>
+</body>
+<script src='index.js'></script>
+</html>
+
